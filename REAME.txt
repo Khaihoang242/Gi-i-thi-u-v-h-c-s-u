@@ -1,0 +1,75 @@
+🔴 Công nghệ sử dụng
+
+Ngôn ngữ: Python 3
+
+Thư viện: PyTorch, NumPy
+
+Môi trường chạy: VS Code / Jupyter Notebook / Terminal (Windows)
+
+PyTorch được dùng để tạo tensor, tính đạo hàm tự động và tối ưu hàm số bằng Gradient Descent.
+
+🟢 Cách hoạt động
+🔹 BTVN 01 – Tính đạo hàm đa thức
+
+Khởi tạo tensor x với requires_grad=True
+
+Định nghĩa hàm:
+y=5x5+6x3−3x+1
+Gọi y.backward() để tính đạo hàm
+
+Giá trị x.grad là độ dốc của đa thức tại điểm x
+
+🔹 BTVN 02 – Gradient Descent cho hàm số
+
+Khởi tạo x = 2
+
+Hàm số:
+y=x3+2x2+5x+1
+
+Tính dy/dx bằng Autograd
+
+Cập nhật x bằng Gradient Descent với alpha = 0.1
+
+Lặp 10 vòng để quan sát sự thay đổi của x
+
+🔹 BTVN 03 – Hồi quy tuyến tính
+
+Tạo dữ liệu giả lập:
+
+x: số giờ học (1–10)
+
+y = 3x + 5 + noise
+
+Khởi tạo tham số w, b
+
+Dự đoán: y_pred = w*x + b
+
+Tính loss bằng MSE
+
+Tối ưu bằng Gradient Descent trong 100 vòng
+
+🔹 BTVN 04 – Copy và Sharing dữ liệu
+
+torch.from_numpy() → dùng chung bộ nhớ với NumPy
+
+torch.tensor() → tạo bản sao dữ liệu
+
+Quan sát sự khác biệt khi thay đổi mảng NumPy
+
+🔹 BTVN 05 – Tạo và reshape Tensor
+
+Tạo tensor bằng: empty, zeros, ones, rand
+
+Thay đổi kích thước tensor bằng: view, view_as
+
+ 🔵 Kết quả
+
+- Hiểu rõ tensor và Autograd trong PyTorch
+
+- Biết cách tính gradient và áp dụng Gradient Descent
+
+- Làm quen với hồi quy tuyến tính cơ bản
+
+- Phân biệt copy và sharing bộ nhớ
+
+- Thành thạo các thao tác tạo và reshape tensor
